@@ -172,6 +172,16 @@ server {
 }
 ```
 
+### Listening on loopback only
+
+The bundled Caddyfiles listen on all interfaces. When the container uses the host network, as with `--network=host`, set `CADDY_EXTRA_GLOBAL_OPTIONS` to listen on loopback only:
+
+```env
+CADDY_EXTRA_GLOBAL_OPTIONS=default_bind 127.0.0.1
+```
+
+The variable can hold any [Caddy global option](https://caddyserver.com/docs/caddyfile/options). Octane sets `CADDY_GLOBAL_OPTIONS` itself, so use this variable instead.
+
 ## Useful Commands
 
 ```bash
