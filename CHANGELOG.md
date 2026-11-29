@@ -1,3 +1,15 @@
+# [1.3.0](https://github.com/angristan/bulla/compare/v1.2.11...v1.3.0) (2026-11-29)
+
+
+### Bug Fixes
+
+* **deps:** update Laravel and Symfony for security advisories ([d4acd00](https://github.com/angristan/bulla/commit/d4acd00da7880290bc6f12a7e0f68c9afe868ccf))
+
+
+### Features
+
+* **deploy:** add CADDY_EXTRA_GLOBAL_OPTIONS to the Caddyfiles ([301474c](https://github.com/angristan/bulla/commit/301474c8f1107e45336327555492c9f3526d7561))
+
 ## [1.2.11](https://github.com/angristan/bulla/compare/v1.2.10...v1.2.11) (2026-11-04)
 
 
